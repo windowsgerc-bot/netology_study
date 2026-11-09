@@ -1,29 +1,202 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="57e76e8e-b820-4706-a670-3b445b08ec26" name="Changes" comment="" />
+    <list default="true" id="57e76e8e-b820-4706-a670-3b445b08ec26" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Git_command.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/PyScripts.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/PyScripts.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/00_PyLab/02_Lesson_12.py" beforeDir="false" afterPath="$PROJECT_DIR$/00_PyLab/02_Lesson_12.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/00_PyLab/02_Lesson_13.py" beforeDir="false" afterPath="$PROJECT_DIR$/00_PyLab/02_Lesson_13.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/00_PyLab/02_Lesson_14.py" beforeDir="false" afterPath="$PROJECT_DIR$/00_PyLab/02_Lesson_14.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/00_PyLab/03_Lesson_3.py" beforeDir="false" afterPath="$PROJECT_DIR$/00_PyLab/03_Lesson_3.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/01_Basic/Exam_01.py" beforeDir="false" afterPath="$PROJECT_DIR$/01_Basic/Exam_01.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/01_Basic/dop_test_4.py" beforeDir="false" afterPath="$PROJECT_DIR$/01_Basic/dop_test_4.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/01_Basic/emojies_list.py" beforeDir="false" afterPath="$PROJECT_DIR$/01_Basic/emojies_list.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/01_Basic/test.py" beforeDir="false" afterPath="$PROJECT_DIR$/01_Basic/test.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/02_Flask/01_test.py" beforeDir="false" afterPath="$PROJECT_DIR$/02_Flask/01_test.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 2
-}]]></component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Learning/Netologia/PyScripts" value="3Lp9up4UOvrsEjeZMWkwEwQvfm5" />
+    </persistenceIdMap>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="32" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+        <option value="Markdown File" />
+      </list>
+    </option>
+  </component>
+  <component name="FlaskConsoleOptions" custom-start-script="import sys; print('Python %s on %s' % (sys.version, sys.platform)); sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo, NoAppException&#10;for module in [&quot;main.py&quot;, &quot;wsgi.py&quot;, &quot;app.py&quot;]:&#10;    try: locals().update(ScriptInfo(app_import_path=module, create_app=None).load_app().make_shell_context()); print(&quot;\nFlask App: %s&quot; % app.import_name); break&#10;    except NoAppException: pass">
+    <envs>
+      <env key="FLASK_APP" value="app" />
+    </envs>
+    <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform)); sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo, NoAppException&#10;for module in [&quot;main.py&quot;, &quot;wsgi.py&quot;, &quot;app.py&quot;]:&#10;    try: locals().update(ScriptInfo(app_import_path=module, create_app=None).load_app().make_shell_context()); print(&quot;\nFlask App: %s&quot; % app.import_name); break&#10;    except NoAppException: pass" />
+    <option name="myEnvs">
+      <map>
+        <entry key="FLASK_APP" value="app" />
+      </map>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000249604109825" />
+      <entry key="MS500" value="1.1273940592577094" />
+      <entry key="S2" value="1.893424089329522" />
+      <entry key="S5" value="2.7896113299401675" />
+      <entry key="S10" value="4.12522916945853" />
+      <entry key="S30" value="7.428157993197055" />
+      <entry key="S60" value="11.25852323161363" />
+      <entry key="M2" value="19.332673354352472" />
+      <entry key="M5" value="37.164267357904606" />
+      <entry key="M10" value="51.59046036446984" />
+      <entry key="M15" value="59.67022213413757" />
+      <entry key="M30" value="76.09530116427818" />
+      <entry key="H1" value="103.92486995780814" />
+      <entry key="H2" value="142.10994748019652" />
+      <entry key="H4" value="177.1613889668655" />
+      <entry key="D1" value="221.0313918600992" />
+      <entry key="W1" value="230.38073459158116" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.0916364807212798E-280" />
+      <entry key="S10" value="1.0626144112768622E-140" />
+      <entry key="S30" value="2.8312907718203976E-47" />
+      <entry key="S60" value="9.021310555606821E-24" />
+      <entry key="M2" value="6.82696771007181E-12" />
+      <entry key="M5" value="1.0807760990775322E-4" />
+      <entry key="M10" value="0.029405558426601912" />
+      <entry key="M15" value="0.20628463866432215" />
+      <entry key="M30" value="2.0388646193274567" />
+      <entry key="H1" value="8.99701352958342" />
+      <entry key="H2" value="21.002356200221058" />
+      <entry key="H4" value="32.832365556338594" />
+      <entry key="D1" value="48.12368477788414" />
+      <entry key="W1" value="51.42669037414221" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9659604390928819" />
+      <entry key="MS500" value="1.1196267619431668" />
+      <entry key="S2" value="1.8903480279366929" />
+      <entry key="S5" value="2.7878498762107067" />
+      <entry key="S10" value="4.1239073998174325" />
+      <entry key="S30" value="7.427323499130934" />
+      <entry key="S60" value="11.257680697769715" />
+      <entry key="M2" value="19.331192304926727" />
+      <entry key="M5" value="37.16252231943726" />
+      <entry key="M10" value="51.61815912903927" />
+      <entry key="M15" value="59.87407592693944" />
+      <entry key="M30" value="78.12751240879984" />
+      <entry key="H1" value="112.9093643207652" />
+      <entry key="H2" value="163.09849781024292" />
+      <entry key="H4" value="209.98320896797628" />
+      <entry key="D1" value="269.15254307678555" />
+      <entry key="W1" value="281.80703920816364" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
   <component name="ProjectId" id="3LKHn9zEvmZKKSW5ry3uyOPGuOI" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="ensembleEnabled" value="false" />
+        <option name="modeId" value="Ask" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "RunOnceActivity.ShowReadmeOnStart": "true"
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.01_test.executor": "Run",
+    "Python.02_Lesson_12.executor": "Run",
+    "Python.02_Lesson_13.executor": "Run",
+    "Python.02_Lesson_14.executor": "Run",
+    "Python.03_Lesson_3.executor": "Run",
+    "Python.Exam_01.executor": "Run",
+    "Python.dictionary_1.1.executor": "Run",
+    "Python.dictionary_1.executor": "Run",
+    "Python.dictionary_2.executor": "Run",
+    "Python.dictionary_3.1.executor": "Run",
+    "Python.dictionary_3.executor": "Run",
+    "Python.dictionary_4.executor": "Run",
+    "Python.dop_test_1.executor": "Run",
+    "Python.dop_test_2.executor": "Run",
+    "Python.dop_test_3.executor": "Run",
+    "Python.dop_test_4.executor": "Run",
+    "Python.function_1.executor": "Run",
+    "Python.function_2.executor": "Run",
+    "Python.function_3.executor": "Run",
+    "Python.test.executor": "Run",
+    "Python.test1.executor": "Run",
+    "Python.test2.executor": "Run",
+    "Python.test3.executor": "Run",
+    "Python.test_01.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Learning/Netologia/PyScripts",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Learning\Netologia\PyScripts\01_Basic" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-ce6832f46686-7b97d883f26b-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.25557.178" />
+        <option value="bundled-python-sdk-34611be1ca5a-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.206" />
       </set>
     </attachedChunks>
   </component>
@@ -34,7 +207,54 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1793196003151</updated>
+      <workItem from="1794139561435" duration="773000" />
+      <workItem from="1794140361069" duration="1279000" />
+      <workItem from="1794202882167" duration="2686000" />
+      <workItem from="1794205589671" duration="8790000" />
     </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="main" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/01_Basic/dop_test_2.py</url>
+          <line>34</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/PyScripts$dop_test_4.coverage" NAME="dop_test_4 Coverage Results" MODIFIED="1794140857483" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/01_Basic" />
+    <SUITE FILE_PATH="coverage/PyScripts$test_01.coverage" NAME="test_01 Coverage Results" MODIFIED="1794141217089" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Copilot_test" />
+    <SUITE FILE_PATH="coverage/PyScripts$Exam_01.coverage" NAME="Exam_01 Coverage Results" MODIFIED="1794211034587" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/01_Basic" />
+    <SUITE FILE_PATH="coverage/PyScripts$03_Lesson_3.coverage" NAME="03_Lesson_3 Coverage Results" MODIFIED="1794210087689" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/00_PyLab" />
   </component>
 </project>
